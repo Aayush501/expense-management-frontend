@@ -18,19 +18,19 @@ const EditReceivableForm = (props) => {
             </Modal.Header>
             <Modal.Body>
                <Form>
-                  <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                  <Form.Group className="mb-3" controlId="editReceivableForm.ControlInput1">
                       <Form.Label>{texts.editReceivableForm.chooseDateLabel}</Form.Label>
                       <Form.Control type="date" />
                   </Form.Group>
-                  <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                  <Form.Group className="mb-3" controlId="editReceivableForm.ControlInput2">
                       <Form.Label>{texts.editReceivableForm.descriptionLabel}</Form.Label>
                       <Form.Control type="text" placeholder={texts.editReceivableForm.descriptionPlaceholder} />
                   </Form.Group>
-                  <Form.Group className="mb-3" controlId="exampleForm.ControlInput3">
+                  <Form.Group className="mb-3" controlId="editReceivableForm.ControlInput3">
                       <Form.Label>{texts.editReceivableForm.givenToLabel}</Form.Label>
                       <Form.Control type="text" placeholder={texts.editReceivableForm.givenToPlaceholder} />
                   </Form.Group>
-                  <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                  <Form.Group className="mb-3" controlId="editReceivableForm.ControlInput4">
                       <Form.Label>{texts.editReceivableForm.receivableAmountLabel}</Form.Label>
                       <Form.Control type="text" placeholder={texts.editReceivableForm.receivableAmountPlaceholder} />
                   </Form.Group>

@@ -222,7 +222,7 @@ export const texts = {
         cancelButton : "Cancel"
     },
     addSettlementForm : {
-        title : "You are marking this",
+        title : "You are marking as setteled this: ",
         addTransactionLabel : "Do you want to add a transaction for this action?",
         amountLabel : "Amount",
         amountPlaceholder : "enter amount",
@@ -306,7 +306,8 @@ export const texts = {
     },
     bankManagementPage : {
         backButton : "< Back",
-        addNewBankButton : "+ Add New Bank"
+        addNewBankButton : "+ Add New Bank",
+        noBanksAvailable : "No Banks Available"
     },
     budgetPage : {
         credit : {

@@ -2,6 +2,8 @@ import Form from 'react-bootstrap/Form';
 import { useDispatch, useSelector } from 'react-redux';
 import { fetchLedgerForSpecificBank } from '../redux/slices/ledgerSlice';
 import { texts } from '../application-texts/ApplicationTexts';
+import { useEffect } from 'react';
+import { fetchBanks } from '../redux/slices/banksSlice';
 
 const DropDownMenu = ({setBankName}) => {
   const dispatch = useDispatch();
@@ -12,6 +14,10 @@ const DropDownMenu = ({setBankName}) => {
    const requiredBank = banks.find(val => val.name === e.target.value);
    dispatch(fetchLedgerForSpecificBank({bankId : requiredBank.id}));
   }
+
+  useEffect(() => {
+    dispatch(fetchBanks({}));
+  }, []);
 
   return (
     <Form.Select aria-label="Month Selection" onChange={(e) => handleValueChange(e)} >

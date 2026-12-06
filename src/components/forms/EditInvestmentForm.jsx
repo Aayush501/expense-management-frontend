@@ -20,18 +20,18 @@ const EditInvestmentForm = (props) => {
             </Modal.Header>
             <Modal.Body>
                 <Form>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                    <Form.Group className="mb-3" controlId="editInvestmentForm.ControlInput1">
                         <Form.Label>{texts.editInvestmentForm.investmentNameLabel}</Form.Label>
                         <Form.Control type="text" placeholder={texts.editInvestmentForm.investmentNamePlaceholder} />
                     </Form.Group>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput3">
+                    <Form.Group className="mb-3" controlId="editInvestmentForm.ControlInput2">
                         <Form.Label>{texts.editInvestmentForm.investmentTypeLabel}</Form.Label>
                         <Form.Select value={investmentType} onChange={(e) => setInvestmentType(e.target.value)} >
                             <option value={'onetime'}>{texts.editInvestmentForm.oneTimeOption}</option>
                             <option value={'sip'}>{texts.editInvestmentForm.sipOption}</option>
                         </Form.Select>
                     </Form.Group>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                    <Form.Group className="mb-3" controlId="editInvestmentForm.ControlInput3">
                         <Form.Label>{texts.editInvestmentForm.currentValueLabel}</Form.Label>
                         <Form.Control type="text" placeholder={texts.editInvestmentForm.currentValuePlaceholder} />
                     </Form.Group>

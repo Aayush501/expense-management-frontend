@@ -23,15 +23,15 @@ const AddExpectedExpenseForm = (props) => {
                 </Modal.Header>
                 <Modal.Body>
                     <Form>
-                        <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                        <Form.Group className="mb-3" controlId="addExpectedExpenseForm.ControlInput1">
                             <Form.Label>{texts.expectedExpenseForm.expenseNameLabel}</Form.Label>
-                            <Form.Control type="text" placeholder={texts.expectedExpenseForm.expenseNamePlaceholder} />
+                            <Form.Control type="text" placeholder={texts.expectedExpenseForm.expectedExpensePlaceholder} />
                         </Form.Group>
-                        <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                        <Form.Group className="mb-3" controlId="addExpectedExpenseForm.ControlTextarea1">
                             <Form.Label>{texts.expectedExpenseForm.expectedAmountLabel}</Form.Label>
                             <Form.Control type='text' placeholder={texts.expectedExpenseForm.expectedAmountPlaceholder}/>
                         </Form.Group>
-                        <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                        <Form.Group className="mb-3" controlId="addExpectedExpenseForm.ControlTextarea2">
                             <Form.Label>{texts.expectedExpenseForm.addTransactionLabel}</Form.Label>
                             <Form.Select value={asTransaction} onChange={(e)=>setAsTransaction(e.target.value)} >
                                 <option value={'yes'}>{texts.expectedExpenseForm.yesOption}</option>
@@ -40,7 +40,7 @@ const AddExpectedExpenseForm = (props) => {
                         </Form.Group>
                             {   asTransaction==='yes' &&
                                 <>
-                                <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                                <Form.Group className="mb-3" controlId="addExpectedExpenseForm.ControlInput2">
                                     <Form.Label>{texts.expectedExpenseForm.selectBankLabel}</Form.Label>
                                     <Form.Select>
                                         {
@@ -48,11 +48,11 @@ const AddExpectedExpenseForm = (props) => {
                                         } 
                                     </Form.Select>
                                 </Form.Group>
-                                <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                                <Form.Group className="mb-3" controlId="addExpectedExpenseForm.ControlTextarea3">
                                     <Form.Label>{texts.expectedExpenseForm.dateLabel}</Form.Label>
                                     <Form.Control type='date'/>
                                 </Form.Group>
-                                <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                                <Form.Group className="mb-3" controlId="addExpectedExpenseForm.ControlTextarea4">
                                     <Form.Label>{texts.expectedExpenseForm.descriptionLabel}</Form.Label>
                                     <Form.Control type='text' placeholder={texts.expectedExpenseForm.descriptionPlaceholder}/>
                                 </Form.Group>

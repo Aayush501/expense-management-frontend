@@ -19,7 +19,7 @@ const EditBankForm = ({show, onHide, bankId, bankName, linkedPhoneNumber, linked
                 </Modal.Header>
                 <Modal.Body>
                     <Form>
-                        <Form.Group className="mb-3 d-flex gap-3 flex-wrap" controlId="exampleForm.ControlInput1">
+                        <Form.Group className="mb-3 d-flex gap-3 flex-wrap" controlId="editBankForm.ControlInput1">
                             <div>
                                 <Form.Label>{texts.editBankForm.currentBankName}</Form.Label>
                                 <Form.Control type="text" placeholder={bankName} disabled/>
@@ -29,7 +29,7 @@ const EditBankForm = ({show, onHide, bankId, bankName, linkedPhoneNumber, linked
                                 <Form.Control type="text" placeholder={texts.editBankForm.updateBankNamePlaceholder} />
                             </div>
                         </Form.Group>
-                        <Form.Group className="mb-3 d-flex gap-3 flex-wrap" controlId="exampleForm.ControlInput2">
+                        <Form.Group className="mb-3 d-flex gap-3 flex-wrap" controlId="editBankForm.ControlInput2">
                              <div>
                                 <Form.Label>{texts.editBankForm.currentLinkedEmail}</Form.Label>
                                 <Form.Control type="text" placeholder={linkedEmail} disabled/>
@@ -39,7 +39,7 @@ const EditBankForm = ({show, onHide, bankId, bankName, linkedPhoneNumber, linked
                                 <Form.Control type="text" placeholder={texts.editBankForm.updateLinkedEmailPlaceholder} />
                             </div>
                         </Form.Group>
-                        <Form.Group className="mb-3 d-flex gap-3 flex-wrap" controlId="exampleForm.ControlInput3">
+                        <Form.Group className="mb-3 d-flex gap-3 flex-wrap" controlId="editBankForm.ControlInput3">
                             <div>
                                 <Form.Label>{texts.editBankForm.currentLinkedPhoneNumber}</Form.Label>
                                 <Form.Control type="text" placeholder={linkedPhoneNumber} disabled/>

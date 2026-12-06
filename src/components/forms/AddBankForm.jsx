@@ -20,19 +20,19 @@ const AddBankForm = (props) => {
             </Modal.Header>
             <Modal.Body>
                 <Form>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                    <Form.Group className="mb-3" controlId="addBankForm.ControlInput1">
                         <Form.Label>{texts.addBankForm.addBankNameLable}</Form.Label>
                         <Form.Control type="text" placeholder={texts.addBankForm.addBankNamePlaceholder} />
                     </Form.Group>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput2">
+                    <Form.Group className="mb-3" controlId="addBankForm.ControlInput2">
                         <Form.Label>{texts.addBankForm.enterLinkedEmailLabel}</Form.Label>
                         <Form.Control type="email" placeholder={texts.addBankForm.enterLinkedEmailPlaceholder} />
                     </Form.Group>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput3">
+                    <Form.Group className="mb-3" controlId="addBankForm.ControlInput3">
                         <Form.Label>{texts.addBankForm.linkedPhoneNumberLabel}</Form.Label>
                         <Form.Control type="tel" placeholder={texts.addBankForm.linkedPhoneNumberPlaceholder} />
                     </Form.Group>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                    <Form.Group className="mb-3" controlId="addBankForm.ControlTextarea1">
                         <Form.Label>{texts.addBankForm.initialBalanceLabel}</Form.Label>
                         <Form.Control type='text' placeholder={texts.addBankForm.initialBalancePlaceholder}/>
                     </Form.Group>

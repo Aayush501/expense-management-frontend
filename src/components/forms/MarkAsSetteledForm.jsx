@@ -19,9 +19,9 @@ const MarkAsSetteledForm = (props) => {
             >
                 <Modal.Header closeButton>
                     <Modal.Title id="contained-modal-title-vcenter">
-                        {texts.addSettlementForm.title} {props.name}
+                        <span>{`${texts.addSettlementForm.title}${props.name}`}</span>
                         <Form>
-                            <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                            <Form.Group className="mb-3" controlId="markAsSetteledForm.ControlTextarea1">
                                 <Form.Label>{texts.addSettlementForm.addTransactionLabel}</Form.Label>
                                 <Form.Select value={asTransaction} onChange={(e)=>setAsTransaction(e.target.value)} >
                                     <option value={'yes'}>{texts.addSettlementForm.yesOption}</option>
@@ -34,7 +34,7 @@ const MarkAsSetteledForm = (props) => {
                 {   asTransaction==='yes' &&
                 <Modal.Body>
                     <Form>
-                        <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                        <Form.Group className="mb-3" controlId="markAsSetteledForm.ControlInput1">
                             <Form.Label>{texts.addSettlementForm.selectBankLabel}</Form.Label>
                             <Form.Select>
                                 {
@@ -42,15 +42,15 @@ const MarkAsSetteledForm = (props) => {
                                 }
                             </Form.Select>
                         </Form.Group>
-                        <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                        <Form.Group className="mb-3" controlId="settlement.date">
                             <Form.Label>{texts.addSettlementForm.dateLabel}</Form.Label>
                             <Form.Control type='date'/>
                         </Form.Group>
-                        <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                        <Form.Group className="mb-3" controlId="settlement.amount">
                             <Form.Label>{texts.addSettlementForm.amountLabel}</Form.Label>
                             <Form.Control type='text' placeholder={texts.addSettlementForm.amountPlaceholder}/>
                         </Form.Group>
-                        <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                        <Form.Group className="mb-3" controlId="settlement.description">
                             <Form.Label>{texts.addSettlementForm.descriptionLabel}</Form.Label>
                             <Form.Control type='text' placeholder={texts.addSettlementForm.descriptionPlaceholder}/>
                         </Form.Group>

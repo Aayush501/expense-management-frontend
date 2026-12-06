@@ -18,19 +18,19 @@ const EditDebtForm = (props) => {
             </Modal.Header>
             <Modal.Body>
                <Form>
-                  <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                  <Form.Group className="mb-3" controlId="editDebtForm.ControlInput1">
                       <Form.Label>{texts.editDebtForm.chooseDateLabel}</Form.Label>
                       <Form.Control type="date" />
                   </Form.Group>
-                  <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                  <Form.Group className="mb-3" controlId="editDebtForm.ControlInput2">
                       <Form.Label>{texts.editDebtForm.descriptionLabel}</Form.Label>
                       <Form.Control type="text" placeholder={texts.editDebtForm.descriptionPlaceholder} />
                   </Form.Group>
-                  <Form.Group className="mb-3" controlId="exampleForm.ControlInput3">
+                  <Form.Group className="mb-3" controlId="editDebtForm.ControlInput3">
                       <Form.Label>{texts.editDebtForm.takenFromLabel}</Form.Label>
                       <Form.Control type="text" placeholder={texts.editDebtForm.takenFromPlaceholder} />
                   </Form.Group>
-                  <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                  <Form.Group className="mb-3" controlId="editDebtForm.ControlInput4">
                       <Form.Label>{texts.editDebtForm.debtAmountLabel}</Form.Label>
                       <Form.Control type="text" placeholder={texts.editDebtForm.debtAmountPlaceholder} />
                   </Form.Group>

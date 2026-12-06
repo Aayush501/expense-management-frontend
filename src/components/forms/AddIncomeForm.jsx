@@ -17,21 +17,21 @@ const AddIncomeForm = (props) => {
                 centered
             > 
                 <Modal.Header closeButton>
-                    <Modal.Title id="contained-modal-title-vcenter">
+                    <Modal.Title controlId="contained-modal-title-vcenter">
                         {texts.addIncomeForm.title}
                     </Modal.Title>
                 </Modal.Header>
                 <Modal.Body>
                     <Form>
-                        <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                        <Form.Group className="mb-3" controlId="addIncomeForm.ControlInput1">
                             <Form.Label>{texts.addIncomeForm.incomeSourceLabel}</Form.Label>
                             <Form.Control type="text" placeholder={texts.addIncomeForm.incomeSourcePlaceholder} />
                         </Form.Group>
-                        <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                        <Form.Group className="mb-3" controlId="addIncomeForm.ControlTextarea1">
                             <Form.Label>{texts.addIncomeForm.amountLabel}</Form.Label>
                             <Form.Control type='text' placeholder={texts.addIncomeForm.amountPlaceholder}/>
                         </Form.Group>
-                        <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                        <Form.Group className="mb-3" controlId="addIncomeForm.ControlTextarea2">
                             <Form.Label>{texts.addIncomeForm.addTransactionLabel}</Form.Label>
                             <Form.Select value={asTransaction} onChange={(e)=>setAsTransaction(e.target.value)} >
                                 <option value={'yes'}>{texts.addIncomeForm.yesOption}</option>
@@ -40,7 +40,7 @@ const AddIncomeForm = (props) => {
                         </Form.Group>
                         {   asTransaction==='yes' &&
                             <>
-                            <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                            <Form.Group className="mb-3" controlId="addIncomeForm.ControlInput2">
                                 <Form.Label>{texts.addIncomeForm.selectBankLabel}</Form.Label>
                                 <Form.Select>
                                     {
@@ -48,11 +48,11 @@ const AddIncomeForm = (props) => {
                                     } 
                                 </Form.Select>
                             </Form.Group>
-                            <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                            <Form.Group className="mb-3" controlId="addIncomeForm.ControlTextarea3">
                                 <Form.Label>{texts.addIncomeForm.dateLabel}</Form.Label>
                                 <Form.Control type='date'/>
                             </Form.Group>
-                            <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                            <Form.Group className="mb-3" controlId="addIncomeForm.ControlTextarea4">
                                 <Form.Label>{texts.addIncomeForm.descriptionLabel}</Form.Label>
                                 <Form.Control type='text' placeholder={texts.addIncomeForm.descriptionPlaceholder}/>
                             </Form.Group>

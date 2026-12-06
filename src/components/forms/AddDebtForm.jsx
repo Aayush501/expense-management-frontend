@@ -22,23 +22,23 @@ const AddDebtForm = (props) => {
             </Modal.Header>
             <Modal.Body>
                <Form>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                    <Form.Group className="mb-3" controlId="addDebtForm.ControlInput1">
                         <Form.Label>{texts.addDebtForm.chooseDateLabel}</Form.Label>
                         <Form.Control type="date" />
                     </Form.Group>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                    <Form.Group className="mb-3" controlId="addDebtForm.ControlInput2">
                         <Form.Label>{texts.addDebtForm.descriptionLabel}</Form.Label>
                         <Form.Control type="text" placeholder={texts.addDebtForm.descriptionPlaceholder} />
                     </Form.Group>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput3">
+                    <Form.Group className="mb-3" controlId="addDebtForm.ControlInput3">
                         <Form.Label>{texts.addDebtForm.takenFromLabel}</Form.Label>
                         <Form.Control type="text" placeholder={texts.addDebtForm.takenFromPlaceholder} />
                     </Form.Group>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                    <Form.Group className="mb-3" controlId="addDebtForm.ControlInput4">
                         <Form.Label>{texts.addDebtForm.debtAmountLabel}</Form.Label>
                         <Form.Control type="text" placeholder={texts.addDebtForm.debtAmountPlaceholder} />
                     </Form.Group>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlTextarea1">
+                    <Form.Group className="mb-3" controlId="addDebtForm.ControlTextarea1">
                         <Form.Label>{texts.addDebtForm.addTransactionLabel}</Form.Label>
                         <Form.Select value={asTransaction} onChange={(e)=>setAsTransaction(e.target.value)} >
                             <option value={'yes'}>{texts.addDebtForm.yesOption}</option>
@@ -47,7 +47,7 @@ const AddDebtForm = (props) => {
                     </Form.Group>
                     {   asTransaction==='yes' &&
                         <>
-                        <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                        <Form.Group className="mb-3" controlId="addDebtForm.ControlInput5">
                             <Form.Label>{texts.addDebtForm.selectBankLabel}</Form.Label>
                             <Form.Select>
                                 {

@@ -38,26 +38,26 @@ const AddTransactionForm = (props) => {
             </Modal.Header>
             <Modal.Body>
                 <Form>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                    <Form.Group className="mb-3" controlId="addTransactionForm.ControlInput1">
                         <Form.Label>{texts.addTransactionForm.chooseDateLabel}</Form.Label>
                         <Form.Control value={date} onChange={(e) => setDate(e.target.value)} type="date" />
                     </Form.Group>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput2">
+                    <Form.Group className="mb-3" controlId="addTransactionForm.ControlInput2">
                         <Form.Label>{texts.addTransactionForm.amountLabel}</Form.Label>
                         <Form.Control type='text' value={amount} onChange={(e) => setAmount(e.target.value)} placeholder={texts.addTransactionForm.amountPlaceholder}/>
                     </Form.Group>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput3">
+                    <Form.Group className="mb-3" controlId="addTransactionForm.ControlInput3">
                         <Form.Label>{texts.addTransactionForm.transactionTypeLabel}</Form.Label>
                         <Form.Select value={transactionType} onChange={(e) => setTransactionType(e.target.value)} >
                             <option value={'credit'}>{texts.addTransactionForm.creditOption}</option>
                             <option value={'debit'}>{texts.addTransactionForm.debitOption}</option>
                         </Form.Select>
                     </Form.Group>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput4">
+                    <Form.Group className="mb-3" controlId="addTransactionForm.ControlInput4">
                         <Form.Label>{texts.addTransactionForm.descriptionLabel}</Form.Label>
                         <Form.Control type='text' placeholder={texts.addTransactionForm.descriptionPlaceholder}/>
                     </Form.Group>
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput5">
+                    <Form.Group className="mb-3" controlId="addTransactionForm.ControlInput5">
                         <Form.Label >{texts.addTransactionForm.affectsBudgetLabel}</Form.Label>
                         <Form.Check type='radio' value={"yes"} label={texts.addTransactionForm.yesOption} checked={affectsBudget==="yes"} onChange={(e) => setAffectsBudget(e.target.value)} />
                         <Form.Check type='radio' value={"no"} label={texts.addTransactionForm.noOption} checked={affectsBudget==="no"} onChange={(e) => setAffectsBudget(e.target.value)} />
@@ -66,7 +66,7 @@ const AddTransactionForm = (props) => {
                         <>
                         {
                             affectsBudget==="yes" && 
-                            <Form.Group className="mb-3" controlId="exampleForm.ControlInput3">
+                            <Form.Group className="mb-3" controlId="addTransactionForm.ControlInput6">
                                 <Form.Label>{texts.addTransactionForm.budgetSectionLabel}</Form.Label>
                                 <Form.Select value={budgetSection} onChange={(e) => setBudgetSection(e.target.value)} >
                                     <option value={'income'}>{texts.addTransactionForm.incomeOption}</option>
@@ -76,12 +76,12 @@ const AddTransactionForm = (props) => {
                         }
                         {
                             affectsBudget==="yes" && budgetSection==="income"? 
-                            <Form.Group className="mb-3" controlId="exampleForm.ControlInput1">
+                            <Form.Group className="mb-3" controlId="addTransactionForm.ControlInput7">
                                 <Form.Label>{texts.addTransactionForm.setIncomeNameLabel}</Form.Label>
                                 <Form.Control type="text" placeholder={texts.addTransactionForm.incomeNamePlaceholder} />
                             </Form.Group>
                             : affectsBudget==="yes" && budgetSection==="expense"? 
-                            <Form.Group className="mb-3" controlId="exampleForm.ControlInput3">
+                            <Form.Group className="mb-3" controlId="addTransactionForm.ControlInput8">
                                 <Form.Label>{texts.addTransactionForm.chooseExpenseLabel}</Form.Label>
                                 <Form.Select value={expectedExpense} onChange={(e) => setExpectedExpense(e.target.value)}>
                                     <option value={''}>{texts.addTransactionForm.chooseExpenseOption}</option>
@@ -96,7 +96,7 @@ const AddTransactionForm = (props) => {
                         }
                         </>
                     }
-                    <Form.Group className="mb-3" controlId="exampleForm.ControlInput5">
+                    <Form.Group className="mb-3" controlId="addTransactionForm.ControlInput9">
                         <Form.Label >{texts.addTransactionForm.portfolioSectionLabel}</Form.Label>
                         <Form.Check type='radio' value={"yes"} label={texts.addTransactionForm.yesOption} checked={affectsPortfolio==="yes"} onChange={(e) => setAffectsPortfolio(e.target.value)} />
                         <Form.Check type='radio' value={"no"} label={texts.addTransactionForm.noOption} checked={affectsPortfolio==="no"} onChange={(e) => setAffectsPortfolio(e.target.value)} />
@@ -105,7 +105,7 @@ const AddTransactionForm = (props) => {
                         <>
                         {
                             affectsPortfolio==="yes" && 
-                            <Form.Group className="mb-3" controlId="exampleForm.ControlInput3">
+                            <Form.Group className="mb-3" controlId="addTransactionForm.ControlInput10">
                                 <Form.Label>{texts.addTransactionForm.portfolioBudgetSectionLabel}</Form.Label>
                                 <Form.Select value={portfolioSection} onChange={(e) => setPortfolioSection(e.target.value)} >
                                     <option value={'investments'}>{texts.addTransactionForm.investmentsOption}</option>
@@ -116,7 +116,7 @@ const AddTransactionForm = (props) => {
                         }
                         {
                             affectsPortfolio==="yes" && portfolioSection==="investments"? 
-                            <Form.Group className="mb-3" controlId="exampleForm.ControlInput3">
+                            <Form.Group className="mb-3" controlId="addTransactionForm.ControlInput11">
                                 <Form.Label>{texts.addTransactionForm.chooseInvestmentLabel}</Form.Label>
                                 <Form.Select value={expectedInvestment} onChange={(e) => setExpectedInvestment(e.target.value)}>
                                     <option value={''}>{texts.addTransactionForm.chooseInvestmentOption}</option>
@@ -129,24 +129,24 @@ const AddTransactionForm = (props) => {
                                     expectedInvestment==="addNew" &&
                                     <>
                                         <Form.Control type='text' value={customInvestment} onChange={(e) => setCustomInvestment(e.target.value)} placeholder={texts.addTransactionForm.addNewInvestmentPlaceholder} />
-                                        <Form.Group className="mb-3" controlId="exampleForm.ControlInput3">
+                                        <Form.Group className="mb-3" controlId="addTransactionForm.ControlInput12">
                                             <Form.Label>{texts.addTransactionForm.investmentTypeLabel}</Form.Label>
                                             <Form.Select value={investmentType} onChange={(e) => setInvestmentType(e.target.value)} >
                                                 <option value={'onetime'}>{texts.addInvestmentForm.oneTimeOption}</option>
                                                 <option value={'sip'}>{texts.addInvestmentForm.sipOption}</option>
                                             </Form.Select>
                                         </Form.Group>
-                                        <Form.Group className="mb-3" controlId="exampleForm.ControlInput3">
+                                        <Form.Group className="mb-3" controlId="addTransactionForm.ControlInput13">
                                             <Form.Control disabled placeholder={`Installment : ${amount}`} />
                                         </Form.Group>
-                                        <Form.Group className="mb-3" controlId="exampleForm.ControlInput3">
+                                        <Form.Group className="mb-3" controlId="addTransactionForm.ControlInput14">
                                             <Form.Control disabled placeholder={`Cumulative : 1`} />
                                         </Form.Group>
                                     </>
                                 }
                             </Form.Group>
                             :affectsPortfolio==="yes"?
-                            <Form.Group className="mb-3" controlId="exampleForm.ControlInput3">
+                            <Form.Group className="mb-3" controlId="addTransactionForm.ControlInput15">
                                 <Form.Label>{texts.addTransactionForm.fromLabel} </Form.Label>
                                 <Form.Control type='text' placeholder={texts.addTransactionForm.authorityPlaceholder} />
                             </Form.Group>

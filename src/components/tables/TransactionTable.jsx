@@ -30,7 +30,7 @@ const TransactionTable = ({name, month, year, bankNameProp}) => {
         </thead>
         <tbody>
           {
-            ledgerEntries.map((i, index) => {
+            ledgerEntries.length>0? ledgerEntries.map((i, index) => {
               return <tr key={i.transactionId}> 
                 <td>{index + 1}</td>
                 <td>{i.transactionId}</td>
@@ -41,7 +41,10 @@ const TransactionTable = ({name, month, year, bankNameProp}) => {
                 <td>{i.balanceAfterThisTransaction}</td>
                 <td><Button style={{marginTop:'-2px'}} size='sm' variant='info' onClick={()=>{setShowEditTransactionForm(true); setEditableTransaction(i)}}>{texts.transactionTable.ledgerTableData.editButton}</Button></td>
               </tr>
-            })
+            }) : 
+            <>
+              {texts.transactionTable.nothingToShowHere}
+            </>
           }
           <EditTransactionForm show={showEditTransactionForm} onHide={()=>setShowEditTransactionForm(false)} transaction={editableTransaction} />
         </tbody>

@@ -83,7 +83,7 @@ describe("InvestmentsSummary", () => {
         <InvestmentsSummary />
       </Provider>
     );
-    fireEvent.click(screen.getByRole("button", { name: textsinvestmentsSummary.addInvestmentButton }));
+    fireEvent.click(screen.getByRole("button", { name: texts.investmentsSummary.addInvestmentButton }));
     expect(await screen.findByText(texts.addInvestmentForm.title)).toBeDefined();
   });
 });

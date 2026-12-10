@@ -43,7 +43,7 @@ const TransactionTable = ({name, month, year, bankNameProp}) => {
               </tr>
             }) : 
             <>
-              No Data Available
+              {texts.transactionTable.nothingToShowHere}
             </>
           }
           <EditTransactionForm show={showEditTransactionForm} onHide={()=>setShowEditTransactionForm(false)} transaction={editableTransaction} />

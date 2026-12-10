@@ -10,7 +10,7 @@ test.describe('TransactionTable', () => {
   });
 
   test('shows nothing-to-show message before a bank is selected', async ({ page }) => {
-    await expect(page.getByText('No Data Available')).toBeVisible();
+    await expect(page.getByText('Nothing To Show Here !!!')).toBeVisible();
   });
 
   test('renders bank dropdown', async ({ page }) => {

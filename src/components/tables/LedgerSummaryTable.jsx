@@ -3,7 +3,7 @@ import { texts } from '../../application-texts/ApplicationTexts';
 import { Table } from 'react-bootstrap';
 
 const LedgerSummaryTable = ({}) => {
-    const {banks} = useSelector((state) => ({banks : state.banks.value}), shallowEqual);
+    const banks = useSelector((state) =>  state.banks.value);
 
     const credits = useSelector((state) => state.ledger.summary.credit);
     const debits = useSelector((state) => state.ledger.summary.debit);
@@ -11,6 +11,7 @@ const LedgerSummaryTable = ({}) => {
 
     return (
         <>
+            { banks.length > 0? 
             <Table responsive>
                 <thead>
                     <tr>
@@ -58,7 +59,10 @@ const LedgerSummaryTable = ({}) => {
                         </td>
                     </tr>
                 </tbody>
-            </Table>
+            </Table> 
+            :
+            "No Banks Found"
+            }
         </>
     )
 }

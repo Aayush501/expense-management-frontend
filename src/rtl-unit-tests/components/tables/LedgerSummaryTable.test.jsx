@@ -22,7 +22,7 @@ const defaultSummary = {
 describe("LedgerSummaryTable", () => {
   it("renders Total column header", () => {
     render(
-      <Provider store={makeStore([], defaultSummary)}>
+      <Provider store={makeStore(["Test-Bank"], defaultSummary)}>
         <LedgerSummaryTable />
       </Provider>
     );
@@ -31,7 +31,7 @@ describe("LedgerSummaryTable", () => {
 
   it("renders Credit, Debit, Net row labels", () => {
     render(
-      <Provider store={makeStore([], defaultSummary)}>
+      <Provider store={makeStore(["Test-Bank"], defaultSummary)}>
         <LedgerSummaryTable />
       </Provider>
     );
@@ -61,7 +61,7 @@ describe("LedgerSummaryTable", () => {
       netCOrD: { total: { amount: 6000 } },
     };
     render(
-      <Provider store={makeStore([], summary)}>
+      <Provider store={makeStore(["Test-Bank"], summary)}>
         <LedgerSummaryTable />
       </Provider>
     );

@@ -19,7 +19,7 @@ test.describe('DropDownMenu', () => {
 
   test('dropdown contains bank options after load', async ({ page }) => {
     const options = page.locator('select option');
-    await expect(options).toHaveCount(await options.count());
+    await expect.poll(async () => await options.count()).toBeGreaterThan(1);
   });
 
   test('selecting a bank updates the dropdown value', async ({ page }) => {

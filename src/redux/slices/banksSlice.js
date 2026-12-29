@@ -3,7 +3,7 @@ import { getBanksDataForUser } from "../../apis/BanksApi";
 
 export const fetchBanks = createAsyncThunk(
     "user/banks/fetch",
-    async ({}, thunkApi) => {
+    async () => {
         const banksData = await getBanksDataForUser();
         return banksData;
     }

@@ -21,7 +21,7 @@ const ReceivablesTable = ({status}) => {
         } else {
           dispatch(fetchReceivedReceivables({}));
         }
-    }, [status]);
+    }, [status, dispatch]);
 
     return ( 
         <>

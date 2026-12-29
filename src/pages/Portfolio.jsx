@@ -14,7 +14,7 @@ const Portfolio = () => {
     if(location.pathname === '/portfolio'){
       navigate('investments');
     }
-  }, [location]);
+  }, [location, navigate]);
 
   return (
     <>

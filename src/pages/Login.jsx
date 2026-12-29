@@ -4,7 +4,6 @@ import Form from 'react-bootstrap/Form';
 import { useNavigate } from 'react-router-dom';
 import { useDispatch } from 'react-redux';
 import { loginUser } from '../redux/slices/userSlice';
-import { fetchBanks } from '../redux/slices/banksSlice';
 import { texts } from '../application-texts/ApplicationTexts';
 
 function Login() {

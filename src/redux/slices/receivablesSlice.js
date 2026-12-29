@@ -3,7 +3,7 @@ import { fetchReceivedReceivablesForUser, fetchRemainingReceivablesForUser } fro
 
 export const fetchRemainingReceivables = createAsyncThunk(
     '/user/fetch/receivables/remaining',
-    async ({}, thunkApi ) => {
+    async () => {
         const receivables = await fetchRemainingReceivablesForUser();
         return receivables;
     }
@@ -11,7 +11,7 @@ export const fetchRemainingReceivables = createAsyncThunk(
 
 export const fetchReceivedReceivables = createAsyncThunk(
     '/user/fetch/receivables/received',
-    async ({}, thunkApi) => {
+    async () => {
         const receivables = await fetchReceivedReceivablesForUser();
         return receivables;
     }

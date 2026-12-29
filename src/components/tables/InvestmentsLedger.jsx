@@ -10,7 +10,7 @@ const InvestmentsLedger = () => {
 
   useEffect(() => {
     dispatch(fetchInvestmentLedgerForSpecificUser({}));
-  }, []);
+  }, [dispatch]);
 
   return (
     <>

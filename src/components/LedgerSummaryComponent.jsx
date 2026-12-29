@@ -19,7 +19,7 @@ const LedgerSummaryComponent = () => {
 
     useEffect(() => {
         dispatch(fetchLedgerSummaryForSpecificMonth({month : month, year : year}));
-    }, [month, year])
+    }, [month, year, dispatch])
 
     return (
         <>

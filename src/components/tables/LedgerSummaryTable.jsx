@@ -1,8 +1,8 @@
-import { shallowEqual, useSelector } from 'react-redux';
+import { useSelector } from 'react-redux';
 import { texts } from '../../application-texts/ApplicationTexts';
 import { Table } from 'react-bootstrap';
 
-const LedgerSummaryTable = ({}) => {
+const LedgerSummaryTable = () => {
     const banks = useSelector((state) =>  state.banks.value);
 
     const credits = useSelector((state) => state.ledger.summary.credit);

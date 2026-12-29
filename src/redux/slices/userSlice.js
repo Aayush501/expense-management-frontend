@@ -3,7 +3,7 @@ import { loginApiCall } from "../../apis/AuthApis"
 
 export const loginUser = createAsyncThunk(
     'user/loginUser',
-    async ({username, password}, thunkApi) => {
+    async ({username, password}) => {
         const userData = await loginApiCall(username, password);
         return userData;
     }

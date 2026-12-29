@@ -17,7 +17,7 @@ const DropDownMenu = ({setBankName}) => {
 
   useEffect(() => {
     dispatch(fetchBanks({}));
-  }, []);
+  }, [dispatch]);
 
   return (
     <Form.Select aria-label="Month Selection" onChange={(e) => handleValueChange(e)} >

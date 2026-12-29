@@ -3,7 +3,7 @@ import { fetchInvestmentLedger, fetchInvestmentsforUser } from "../../apis/Inves
 
 export const fetchInvestmentsForSpecificUser = createAsyncThunk(
     '/user/fetch/investments',
-    async ({}, thunkApi) => {
+    async () => {
         const investments = await fetchInvestmentsforUser();
         return investments;
     }
@@ -11,7 +11,7 @@ export const fetchInvestmentsForSpecificUser = createAsyncThunk(
 
 export const fetchInvestmentLedgerForSpecificUser = createAsyncThunk(
     '/user/fetch/investment/ledger',
-    async ({}, thunkApi) => {
+    async () => {
         const investmentLedger = await fetchInvestmentLedger();
         return investmentLedger;
     }

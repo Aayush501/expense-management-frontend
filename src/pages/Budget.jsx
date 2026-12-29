@@ -30,7 +30,7 @@ const Budget = () => {
 
   useEffect(() => {
     dispatch(fetchBudget({month, year}));
-  }, [month, year])
+  }, [month, year, dispatch])
 
   return (
     <>

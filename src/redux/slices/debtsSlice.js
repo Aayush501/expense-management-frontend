@@ -3,7 +3,7 @@ import { fetchPaidDebtsForUser, fetchRemainingDebtsForUser } from "../../apis/De
 
 export const fetchRemainingDebts = createAsyncThunk(
     '/user/fetch/debts/remaining',
-    async ({}, thunkApi) => {
+    async () => {
         const debts = await fetchRemainingDebtsForUser();
         return debts;
     }
@@ -11,7 +11,7 @@ export const fetchRemainingDebts = createAsyncThunk(
 
 export const fetchPaidDebt = createAsyncThunk(
     '/user/fetch/debts/paid',
-    async ({}, thunkApi) => {
+    async () => {
         const debts = await fetchPaidDebtsForUser();
         return debts;
     }

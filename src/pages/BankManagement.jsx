@@ -22,7 +22,7 @@ const BankManagement = () => {
 
     useEffect(() => {
         dispatch(fetchBanks({}));
-    }, []);
+    }, [dispatch]);
 
     return (
         <>

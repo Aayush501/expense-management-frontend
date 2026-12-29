@@ -19,7 +19,7 @@ const InvestmentsSummary = () => {
 
     useEffect(() => {
         dispatch(fetchInvestmentsForSpecificUser({}));
-    }, []);
+    }, [dispatch]);
 
     return (
         <>

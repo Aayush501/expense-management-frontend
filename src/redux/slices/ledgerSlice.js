@@ -3,7 +3,7 @@ import { fetchLedgerForUser, fetchLedgerForBank, fetchLedgerSummary } from "../.
 
 export const fetchLedger = createAsyncThunk(
     '/user/fetch/ledger',
-    async ({}, thunkApi) => {
+    async () => {
         const ledgerData = await fetchLedgerForUser();
         return ledgerData;
     }
@@ -11,7 +11,7 @@ export const fetchLedger = createAsyncThunk(
 
 export const fetchLedgerForSpecificBank = createAsyncThunk(
     '/user/fetch/ledger/bank',
-    async ({bankId}, thunkApi) => {
+    async ({bankId}) => {
         const ledgerData = await fetchLedgerForBank(bankId);
         return ledgerData;
     }
@@ -19,7 +19,7 @@ export const fetchLedgerForSpecificBank = createAsyncThunk(
 
 export const fetchLedgerSummaryForSpecificMonth = createAsyncThunk(
     '/user/fetch/ledger/summary',
-    async ({month, year}, thunkApi) => {
+    async ({month, year}) => {
         const ledgerSummary = await fetchLedgerSummary(month, year);
         return ledgerSummary;
     }

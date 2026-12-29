@@ -10,7 +10,7 @@ const UserDashBoardHome = () => {
   
   useEffect(() => {
     dispatch(fetchBanks({}));
-  }, []);
+  }, [dispatch]);
 
   return (
     <>

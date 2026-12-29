@@ -10,7 +10,7 @@ import { emptyReceivables } from '../redux/slices/receivablesSlice';
 import { CircleUserRound } from 'lucide-react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { texts } from '../application-texts/ApplicationTexts';
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 
 
 const NavbarAccountOptions = () => {
@@ -23,10 +23,12 @@ const NavbarAccountOptions = () => {
 
     const location = useLocation();
     const currentPath = location.pathname;
-    
-    useEffect(() => {
+    const [prevPath, setPrevPath] = useState(currentPath);
+
+    if (currentPath !== prevPath) {
+        setPrevPath(currentPath);
         setShowTooltip(false);
-    }, [currentPath]);
+    }
 
     const handleLogout = () => {
         dispatch(emptyUser());

@@ -5,7 +5,7 @@ import { texts } from '../application-texts/ApplicationTexts';
 const TotalSavings = () => {
 
   const sharedData = useSelector((state) => state.budget.shared);
-  const savings = sharedData.lenght===0? 0 : useSelector((state) => state.budget.shared.totalSavings);
+  const savings = useSelector((state) => sharedData.lenght===0? 0 : state.budget.shared.totalSavings);
 
   return (
     <Table responsive variant='success' className='m-0'>

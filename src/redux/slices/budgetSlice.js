@@ -3,7 +3,7 @@ import { fetchBudgetForSpecificMonthForUser } from "../../apis/BudgetApi";
 
 export const fetchBudget = createAsyncThunk(
     '/user/fetch/budget',
-    async ({month, year}, thunkApi) => {
+    async ({month, year}) => {
         const budgetData = await fetchBudgetForSpecificMonthForUser(month, year);
         return budgetData;
     }

@@ -14,7 +14,7 @@ const PortfolioTabs = ({name}) => {
             const pathToNavigate = `${options[1].toLowerCase()}`
             navigate(pathToNavigate);
         }
-    }, [location]);
+    }, [location, navigate, options]);
 
     return (
         <>

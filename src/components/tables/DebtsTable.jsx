@@ -19,7 +19,7 @@ const DebtsTable = ({statusProp}) => {
     } else {
       dispatch(fetchPaidDebt({}));
     }
-  }, [statusProp]);
+  }, [statusProp, dispatch]);
 
   return (
     <>
